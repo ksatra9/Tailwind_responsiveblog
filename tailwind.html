@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Blog Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold text-blue-600">MyBlog</div>
+      <div class="space-x-6 hidden md:flex">
+        <a href="#" class="text-gray-600 hover:text-blue-600">Home</a>
+        <a href="#" class="text-gray-600 hover:text-blue-600">About</a>
+        <a href="#" class="text-gray-600 hover:text-blue-600">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-100 py-20 text-center px-6">
+    <h1 class="text-4xl font-bold mb-4">Welcome to My Blog</h1>
+    <p class="text-xl text-gray-700 mb-6">Sharing ideas, stories, and tutorials</p>
+    <a href="#" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition">Get Started</a>
+  </section>
+
+  <!-- Blog Cards Section -->
+  <section class="max-w-7xl mx-auto px-4 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Card 1 -->
+      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:shadow-xl transition">
+        <img src="outdoor nature.jpg" alt="Blog Image" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h2 class="text-xl font-medium mb-2">Exploring the Outdoors</h2>
+          <p class="text-gray-600 mb-4">Discover the beauty of nature with our curated outdoor experiences and trips.Feel connected with nature and be stress releived!!!</p>
+          <a href="#" class="text-blue-600 font-semibold hover:underline">Read More</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:shadow-xl transition">
+        <img src="tech trends.jpg" alt="Blog Image" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h2 class="text-xl font-medium mb-2">Latest Tech Trends</h2>
+          <p class="text-gray-600 mb-4">Stay updated with the ever-evolving world of technology and innovation.Learn about the latest trends in technology.</p>
+          <a href="#" class="text-blue-600 font-semibold hover:underline">Read More</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:shadow-xl transition">
+        <img src="delecious recipies.jpg" alt="Blog Image" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h2 class="text-xl font-medium mb-2">Delicious Recipes</h2>
+          <p class="text-gray-600 mb-4">Try out our latest healthy and tasty recipes that are easy to make at home.You should try it once!!</p>
+          <a href="#" class="text-blue-600 font-semibold hover:underline">Read More</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white py-6 text-center text-gray-500 text-sm">
+    © 2025 MyBlog. All rights reserved.
+  </footer>
+
+</body>
+</html>
